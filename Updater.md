@@ -3,26 +3,7 @@ This is the LegendaryClient updater
 Because this updater doesn't get new files from riot games, you will need to update your lol client first before launching the patcher.
 I will be fixing this later but currently this will be required
 This is the source code for the Updater
-`
 
-using ICSharpCode.SharpZipLib.GZip;
-using ICSharpCode.SharpZipLib.Tar;
-using LegendaryClient.Logic;
-using LegendaryClient.Logic.Patcher;
-using System;
-using System.IO;
-using System.Net;
-using System.Security.Cryptography;
-using System.Threading;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Threading;
-
-namespace LegendaryClient.Windows
-{
-    /// <summary>
-    /// Interaction logic for PatcherPage.xaml
-    /// </summary>
     public partial class PatcherPage : Page
     {
         public PatcherPage()
