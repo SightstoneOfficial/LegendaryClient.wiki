@@ -1,0 +1,1 @@
+There is always a different way to do things. People may see this as a waste of time, but I call this learning, to me and my peers 
