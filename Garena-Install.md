@@ -1,0 +1,2 @@
+Ganena Installation is a little more dificult then normal LC installs because it involves replacing (Please back up that file) the LOL Client, because it needs to get the partner credentials that the Garnea+ client sends
+I will post a install guide later
